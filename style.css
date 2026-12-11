@@ -14,16 +14,58 @@ body{
     margin: auto;
     background-color: #fff;
     
+    
 }
 /* Päis*/
 .header{
-background-color: #000;
-
+background-color: #13b190;
+color: #fff;
+line-height: 100px;
+padding-left: 20px;
+/*padding 4 nr*/
+/*üles, alla, vasakule, paremale*/
 }
 
-
-
+.nav{
+background-color: #545bbd;
+display: block;
+list-style-type: none;
+height: 60px;
+line-height: 60px;
+}
+.nav a{ 
+    color: #fff;
+    text-decoration: none;
+}
+.nav a:hover{
+    text-decoration: underline;
+    color: antiquewhite;
+}
+ 
+.nav li{
+float: left;
+padding-left: 20px;
+}
+/*Sisu*/
 .content{
+padding: 20px;
+line-height: 24px;
+}
+h2, p{
+    margin: 20px;
+}
+.content img{
+    width: 100%;
+}
 
+.content ul{
+    margin-left: 20px;
 }
 /*Jalus*/
+.footer{
+    background-color: black;
+    color: #fff;
+    line-height: 100px;
+}
+/* väline abi foundation css
+bootstrap*/
